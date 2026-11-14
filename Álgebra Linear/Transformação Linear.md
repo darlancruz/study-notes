@@ -71,5 +71,9 @@ $$---
 
 ## Métodos para Encontrar as Transformações Lineares
 
-## Pela Definição
+### Existência de uma T.L.
+
+### Uso da Definição
+
+### Matriz de Transformação Linear
 
