@@ -17,4 +17,4 @@ Não existe código rodando nesse nível, existe apenas o redirecionamento dos e
 
 ## MPC, MIR, Inanição do Processador e o Nível ISA
 
-
+Para gerenciar a busca e a decodificação das instruções que a ULA vai utilizar, 
